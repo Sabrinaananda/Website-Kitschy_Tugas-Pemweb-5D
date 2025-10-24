@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toko Parfum - Kontak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">Toko<span>Parfum</span></h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Tentang</a>
+      <a href="contact.html" class="active">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Kontak Section -->
+  <section class="contact">
+    <h2>Hubungi Kami</h2>
+    <p>Isi formulir di bawah ini untuk menghubungi kami.</p>
+    <form class="contact-form" action="send.php" method="POST">
+      <input type="text" name="nama" placeholder="Nama Lengkap" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="pesan" rows="5" placeholder="Pesan Anda" required></textarea>
+      <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Toko Parfum | Wangi yang Menginspirasi</p>
+  </footer>
+
+  <!-- Script Notifikasi -->
+  <script>
+    // jika ada parameter ?status=success di URL, tampilkan alert
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("status") === "success") {
+      alert("Pesan Anda telah diterima! Terima kasih sudah menghubungi kami.");
+    }
+  </script>
+</body>
+</html>
+
